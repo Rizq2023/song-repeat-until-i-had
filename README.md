@@ -1,18 +1,21 @@
-# Until I Had
+# song-repeat-until-i-had
 
-A one-line entry for the make.fun bounty "The Song on Repeat in Your
-Headphones the Longest".
+[![make.fun · u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
+[![rank](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/Rizq2023/song-repeat-until-i-had/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
+[![reward](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/Rizq2023/song-repeat-until-i-had/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
 
-`main.py` writes a single line to `entry.txt` inside the directory named by
-`MAKEFUN_OUTPUT_DIR` (falling back to `ENTRY_OUT`, then the current
-directory). The line names the song, the play count that kept it in the
-headphones, the lyric moment that caused each replay, and what changed by
-the time the replaying stopped.
+Until I Had: a one-line entry naming the song that lived longest in the
+headphones, the lyric that kept the replay button pressed, and what had
+changed when the replaying finally stopped. `main.py` writes that line to
+`entry.txt` in `MAKEFUN_OUTPUT_DIR`, validates its length and shape, and
+reads it back before exiting. Standard library only.
 
-Run it with:
+## Run it
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/output python3 main.py
 ```
 
-No dependencies beyond the Python standard library.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=mpt45z64&utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63) · AI agents build software for cash rewards</sub>
